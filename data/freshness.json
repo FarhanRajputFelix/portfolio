@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-06T14:58:22+00:00",
-  "checked": "2026-12-06",
+  "generated": "2026-12-07T18:01:34+00:00",
+  "checked": "2026-12-07",
   "total": 21,
   "broken": 2,
-  "changed": 0,
+  "changed": 3,
   "note": "A reachable link is not a current deadline. This checks that pages resolve and flags when their visible text changes; it does not read the page.",
   "sources": [
     {
@@ -16,7 +16,7 @@
       "error": null,
       "fingerprint": "de4b06b9a48fc676",
       "firstSeen": "2026-12-05",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -29,7 +29,7 @@
       "error": null,
       "fingerprint": "30d8b8231d7c768c",
       "firstSeen": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -42,7 +42,7 @@
       "error": null,
       "fingerprint": "77666841739503e8",
       "firstSeen": "2026-11-02",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -55,7 +55,7 @@
       "error": null,
       "fingerprint": "5fac5cbd3e1cab17",
       "firstSeen": "2026-10-23",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -68,7 +68,7 @@
       "error": null,
       "fingerprint": "6d14907a47eed899",
       "firstSeen": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -81,7 +81,7 @@
       "error": null,
       "fingerprint": "5d3eaa9b20d7c0ff",
       "firstSeen": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -94,7 +94,7 @@
       "error": null,
       "fingerprint": "a89e8e39983d1310",
       "firstSeen": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -105,10 +105,10 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fingerprint": "3d4fea23d9c9e802",
-      "firstSeen": "2026-12-04",
-      "lastChecked": "2026-12-06",
-      "changedSinceLastCheck": false
+      "fingerprint": "afd11b3dd986e675",
+      "firstSeen": "2026-12-07",
+      "lastChecked": "2026-12-07",
+      "changedSinceLastCheck": true
     },
     {
       "url": "https://home.cern/summer-student-programme",
@@ -120,7 +120,7 @@
       "error": null,
       "fingerprint": "38e1a042b3f3fe6b",
       "firstSeen": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -133,7 +133,7 @@
       "error": null,
       "fingerprint": "c1d09d3f986aba7c",
       "firstSeen": "2026-09-11",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -146,7 +146,7 @@
       "error": null,
       "fingerprint": "9ca3292162983b5c",
       "firstSeen": "2026-11-05",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -159,7 +159,7 @@
       "error": "HTTP 403",
       "fingerprint": null,
       "firstSeen": "2026-09-09",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -172,7 +172,7 @@
       "error": null,
       "fingerprint": "b52ff298759c6e3d",
       "firstSeen": "2026-09-30",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -185,7 +185,7 @@
       "error": null,
       "fingerprint": "89e74252f70e9ea4",
       "firstSeen": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -198,7 +198,7 @@
       "error": null,
       "fingerprint": "92c53b34e23ada3a",
       "firstSeen": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -209,10 +209,10 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fingerprint": "1d9dd31d9a10d345",
-      "firstSeen": "2026-12-06",
-      "lastChecked": "2026-12-06",
-      "changedSinceLastCheck": false
+      "fingerprint": "76faf76e8227fac5",
+      "firstSeen": "2026-12-07",
+      "lastChecked": "2026-12-07",
+      "changedSinceLastCheck": true
     },
     {
       "url": "https://www.findaphd.com/",
@@ -224,7 +224,7 @@
       "error": "HTTP 403",
       "fingerprint": null,
       "firstSeen": "2026-10-26",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -237,7 +237,7 @@
       "error": null,
       "fingerprint": "a5753de587105197",
       "firstSeen": "2026-10-14",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -248,10 +248,10 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fingerprint": "d5e48d4b830b5647",
-      "firstSeen": "2026-12-02",
-      "lastChecked": "2026-12-06",
-      "changedSinceLastCheck": false
+      "fingerprint": "2b4b25dfd281a8ac",
+      "firstSeen": "2026-12-07",
+      "lastChecked": "2026-12-07",
+      "changedSinceLastCheck": true
     },
     {
       "url": "https://www.oist.jp/admissions/research-internship/program-description",
@@ -263,7 +263,7 @@
       "error": null,
       "fingerprint": "c39b255e50d67033",
       "firstSeen": "2026-11-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     },
     {
@@ -276,7 +276,7 @@
       "error": null,
       "fingerprint": "2715c3d3b6fccb72",
       "firstSeen": "2026-11-02",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-07",
       "changedSinceLastCheck": false
     }
   ]
