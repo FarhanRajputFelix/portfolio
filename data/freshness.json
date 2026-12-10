@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-09T19:47:21+00:00",
-  "checked": "2026-12-09",
+  "generated": "2026-12-10T21:43:22+00:00",
+  "checked": "2026-12-10",
   "total": 21,
-  "broken": 3,
-  "changed": 4,
+  "broken": 2,
+  "changed": 3,
   "note": "A reachable link is not a current deadline. This checks that pages resolve and flags when their visible text changes; it does not read the page.",
   "sources": [
     {
@@ -14,9 +14,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fingerprint": "de4b06b9a48fc676",
-      "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
+      "fingerprint": "13515d196d0dc680",
+      "firstSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": true
     },
     {
@@ -29,7 +29,7 @@
       "error": null,
       "fingerprint": "30d8b8231d7c768c",
       "firstSeen": "2026-12-03",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -42,7 +42,7 @@
       "error": null,
       "fingerprint": "77666841739503e8",
       "firstSeen": "2026-11-02",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -55,7 +55,7 @@
       "error": null,
       "fingerprint": "5fac5cbd3e1cab17",
       "firstSeen": "2026-10-23",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -68,7 +68,7 @@
       "error": null,
       "fingerprint": "6d14907a47eed899",
       "firstSeen": "2026-12-03",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -79,10 +79,10 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fingerprint": "5d3eaa9b20d7c0ff",
-      "firstSeen": "2026-12-03",
-      "lastChecked": "2026-12-09",
-      "changedSinceLastCheck": false
+      "fingerprint": "66c38055f2ba9f46",
+      "firstSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
+      "changedSinceLastCheck": true
     },
     {
       "url": "https://ellis.eu/research/phd-postdoc",
@@ -94,8 +94,8 @@
       "error": null,
       "fingerprint": "3174d0165684f527",
       "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
-      "changedSinceLastCheck": true
+      "lastChecked": "2026-12-10",
+      "changedSinceLastCheck": false
     },
     {
       "url": "https://euraxess.ec.europa.eu/jobs",
@@ -107,7 +107,7 @@
       "error": null,
       "fingerprint": "3d4fea23d9c9e802",
       "firstSeen": "2026-12-08",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -120,8 +120,8 @@
       "error": null,
       "fingerprint": "3e1430d1425e1944",
       "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
-      "changedSinceLastCheck": true
+      "lastChecked": "2026-12-10",
+      "changedSinceLastCheck": false
     },
     {
       "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
@@ -133,7 +133,7 @@
       "error": null,
       "fingerprint": "c1d09d3f986aba7c",
       "firstSeen": "2026-09-11",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -146,7 +146,7 @@
       "error": null,
       "fingerprint": "9ca3292162983b5c",
       "firstSeen": "2026-11-05",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -159,7 +159,7 @@
       "error": "HTTP 403",
       "fingerprint": null,
       "firstSeen": "2026-09-09",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -172,7 +172,7 @@
       "error": null,
       "fingerprint": "b52ff298759c6e3d",
       "firstSeen": "2026-09-30",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -185,7 +185,7 @@
       "error": null,
       "fingerprint": "89e74252f70e9ea4",
       "firstSeen": "2026-12-03",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -198,7 +198,7 @@
       "error": null,
       "fingerprint": "92c53b34e23ada3a",
       "firstSeen": "2026-11-19",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -206,12 +206,12 @@
       "usedBy": [
         "job-source"
       ],
-      "status": 403,
-      "ok": false,
-      "error": "HTTP 403",
-      "fingerprint": null,
-      "firstSeen": "2026-12-08",
-      "lastChecked": "2026-12-09",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fingerprint": "76faf76e8227fac5",
+      "firstSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -224,7 +224,7 @@
       "error": "HTTP 403",
       "fingerprint": null,
       "firstSeen": "2026-10-26",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -237,7 +237,7 @@
       "error": null,
       "fingerprint": "a5753de587105197",
       "firstSeen": "2026-10-14",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -248,9 +248,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fingerprint": "7d80bd51a77dc1d5",
-      "firstSeen": "2026-12-09",
-      "lastChecked": "2026-12-09",
+      "fingerprint": "e5607912eaca393f",
+      "firstSeen": "2026-12-10",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": true
     },
     {
@@ -263,7 +263,7 @@
       "error": null,
       "fingerprint": "c39b255e50d67033",
       "firstSeen": "2026-11-17",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     },
     {
@@ -276,7 +276,7 @@
       "error": null,
       "fingerprint": "2715c3d3b6fccb72",
       "firstSeen": "2026-11-02",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "changedSinceLastCheck": false
     }
   ]
