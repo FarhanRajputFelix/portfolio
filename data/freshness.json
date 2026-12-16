@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-16T01:47:27+00:00",
+  "generated": "2026-12-16T16:33:02+00:00",
   "checked": "2026-12-16",
   "total": 21,
   "broken": 2,
-  "changed": 3,
+  "changed": 4,
   "note": "A reachable link is not a current deadline. This checks that pages resolve and flags when their visible text changes; it does not read the page.",
   "sources": [
     {
@@ -14,7 +14,7 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fingerprint": "42715c8dfa3a7a8d",
+      "fingerprint": "de4b06b9a48fc676",
       "firstSeen": "2026-12-16",
       "lastChecked": "2026-12-16",
       "changedSinceLastCheck": true
@@ -144,10 +144,10 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fingerprint": "e398b86a1df60485",
-      "firstSeen": "2026-12-15",
+      "fingerprint": "f2c3df0ebde2fd00",
+      "firstSeen": "2026-12-16",
       "lastChecked": "2026-12-16",
-      "changedSinceLastCheck": false
+      "changedSinceLastCheck": true
     },
     {
       "url": "https://mbzuai.ac.ae/study/graduate-admission-process/",
@@ -183,7 +183,7 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fingerprint": "1e1cafb93c13b6a4",
+      "fingerprint": "756753acd88cf554",
       "firstSeen": "2026-12-16",
       "lastChecked": "2026-12-16",
       "changedSinceLastCheck": true
@@ -248,7 +248,7 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fingerprint": "1d3c520219256489",
+      "fingerprint": "9615b8cfe197487e",
       "firstSeen": "2026-12-16",
       "lastChecked": "2026-12-16",
       "changedSinceLastCheck": true
