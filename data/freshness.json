@@ -1,9 +1,9 @@
 {
-  "generated": "2027-01-01T14:17:23+00:00",
-  "checked": "2027-01-01",
+  "generated": "2027-01-02T12:52:03+00:00",
+  "checked": "2027-01-02",
   "total": 21,
-  "broken": 2,
-  "changed": 7,
+  "broken": 3,
+  "changed": 1,
   "note": "A reachable link is not a current deadline. This checks that pages resolve and flags when their visible text changes; it does not read the page.",
   "sources": [
     {
@@ -16,7 +16,7 @@
       "error": null,
       "fingerprint": "1095d676da211a94",
       "firstSeen": "2026-12-30",
-      "lastChecked": "2027-01-01",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     },
     {
@@ -29,7 +29,7 @@
       "error": null,
       "fingerprint": "657b58911b5af1ce",
       "firstSeen": "2026-12-23",
-      "lastChecked": "2027-01-01",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     },
     {
@@ -42,7 +42,7 @@
       "error": null,
       "fingerprint": "77666841739503e8",
       "firstSeen": "2026-11-02",
-      "lastChecked": "2027-01-01",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     },
     {
@@ -55,7 +55,7 @@
       "error": null,
       "fingerprint": "5fac5cbd3e1cab17",
       "firstSeen": "2026-10-23",
-      "lastChecked": "2027-01-01",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     },
     {
@@ -68,7 +68,7 @@
       "error": null,
       "fingerprint": "6d14907a47eed899",
       "firstSeen": "2026-12-03",
-      "lastChecked": "2027-01-01",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     },
     {
@@ -81,7 +81,7 @@
       "error": null,
       "fingerprint": "984450bd199a75e2",
       "firstSeen": "2026-12-31",
-      "lastChecked": "2027-01-01",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     },
     {
@@ -94,7 +94,7 @@
       "error": null,
       "fingerprint": "3174d0165684f527",
       "firstSeen": "2026-12-09",
-      "lastChecked": "2027-01-01",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     },
     {
@@ -107,7 +107,7 @@
       "error": null,
       "fingerprint": "3d4fea23d9c9e802",
       "firstSeen": "2026-12-08",
-      "lastChecked": "2027-01-01",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     },
     {
@@ -120,8 +120,8 @@
       "error": null,
       "fingerprint": "83b72fe48ffcef5a",
       "firstSeen": "2027-01-01",
-      "lastChecked": "2027-01-01",
-      "changedSinceLastCheck": true
+      "lastChecked": "2027-01-02",
+      "changedSinceLastCheck": false
     },
     {
       "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
@@ -133,8 +133,8 @@
       "error": null,
       "fingerprint": "1417b4d1c161bbc0",
       "firstSeen": "2027-01-01",
-      "lastChecked": "2027-01-01",
-      "changedSinceLastCheck": true
+      "lastChecked": "2027-01-02",
+      "changedSinceLastCheck": false
     },
     {
       "url": "https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html",
@@ -146,8 +146,8 @@
       "error": null,
       "fingerprint": "037e6fb31823a88e",
       "firstSeen": "2027-01-01",
-      "lastChecked": "2027-01-01",
-      "changedSinceLastCheck": true
+      "lastChecked": "2027-01-02",
+      "changedSinceLastCheck": false
     },
     {
       "url": "https://mbzuai.ac.ae/study/graduate-admission-process/",
@@ -159,7 +159,7 @@
       "error": "HTTP 403",
       "fingerprint": null,
       "firstSeen": "2026-09-09",
-      "lastChecked": "2027-01-01",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     },
     {
@@ -172,7 +172,7 @@
       "error": null,
       "fingerprint": "b52ff298759c6e3d",
       "firstSeen": "2026-09-30",
-      "lastChecked": "2027-01-01",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     },
     {
@@ -183,9 +183,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fingerprint": "87eeb0a39858c578",
-      "firstSeen": "2027-01-01",
-      "lastChecked": "2027-01-01",
+      "fingerprint": "c57a8cc09ca3f0ae",
+      "firstSeen": "2027-01-02",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": true
     },
     {
@@ -198,20 +198,20 @@
       "error": null,
       "fingerprint": "5b28be1e3ab7dddf",
       "firstSeen": "2027-01-01",
-      "lastChecked": "2027-01-01",
-      "changedSinceLastCheck": true
+      "lastChecked": "2027-01-02",
+      "changedSinceLastCheck": false
     },
     {
       "url": "https://www.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
       "usedBy": [
         "job-source"
       ],
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fingerprint": "8a84d63611577154",
-      "firstSeen": "2027-01-01",
-      "lastChecked": "2027-01-01",
+      "status": 403,
+      "ok": false,
+      "error": "HTTP 403",
+      "fingerprint": null,
+      "firstSeen": "2027-01-02",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     },
     {
@@ -224,7 +224,7 @@
       "error": "HTTP 403",
       "fingerprint": null,
       "firstSeen": "2026-10-26",
-      "lastChecked": "2027-01-01",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     },
     {
@@ -237,7 +237,7 @@
       "error": null,
       "fingerprint": "a5753de587105197",
       "firstSeen": "2026-10-14",
-      "lastChecked": "2027-01-01",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     },
     {
@@ -250,8 +250,8 @@
       "error": null,
       "fingerprint": "a2fcd186e8068f1b",
       "firstSeen": "2027-01-01",
-      "lastChecked": "2027-01-01",
-      "changedSinceLastCheck": true
+      "lastChecked": "2027-01-02",
+      "changedSinceLastCheck": false
     },
     {
       "url": "https://www.oist.jp/admissions/research-internship/program-description",
@@ -263,8 +263,8 @@
       "error": null,
       "fingerprint": "dea6cab78526b4a1",
       "firstSeen": "2027-01-01",
-      "lastChecked": "2027-01-01",
-      "changedSinceLastCheck": true
+      "lastChecked": "2027-01-02",
+      "changedSinceLastCheck": false
     },
     {
       "url": "https://www.s.u-tokyo.ac.jp/en/utrip/",
@@ -276,7 +276,7 @@
       "error": null,
       "fingerprint": "2715c3d3b6fccb72",
       "firstSeen": "2026-11-02",
-      "lastChecked": "2027-01-01",
+      "lastChecked": "2027-01-02",
       "changedSinceLastCheck": false
     }
   ]
